@@ -1,11 +1,11 @@
-## [Advent of Code](https://adventofcode.com/2020/about)
+## [Advent of Code](https://adventofcode.com/about)
 
 This is my personal Advent of Code repository with my solutions
 
 ```ts
                  1111111111222222
         1234567890123456789012345
-2026)   ******......                (12/24⭐)
+2026)   **********..                (18/24⭐)
 2025)   **********..                (19/24⭐)
 2024)   ********************.....   (37/50⭐)
 2023)   *******..................   (13/50⭐)
